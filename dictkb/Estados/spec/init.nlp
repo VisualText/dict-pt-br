@@ -8,9 +8,9 @@
 
 @CODE
 
-G("dict") = "pt-estados.dict";
-G("estados") = getconcept(findroot(),"estados");
-G("completo") = getconcept(G("estados"),"completo");
-G("abrev") = getconcept(G("estados"),"abrev");
+G.dict = "pt-estados.dict";
+G.estados = getconcept(findroot(),"estados");
+G.completo = getconcept(G.estados,"completo");
+G.abrev = getconcept(G.estados,"abrev");
 
 @@CODE

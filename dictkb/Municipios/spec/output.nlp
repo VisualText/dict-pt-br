@@ -8,20 +8,20 @@
 
 @CODE
 
-G("dict") << "# Municipios do Brasil\n";
+G.dict << "# Municipios do Brasil\n";
 
-sortchilds(G("kb"));
-SaveKB("pt-municipio.kbb",G("kb"),2);
+sortchilds(G.kb);
+SaveKB("pt-municipio.kbb",G.kb,2);
 
-L("mun") = down(G("kb"));
+L.mun = down(G.kb);
 
-while (L("mun")) {
-	G("dict") << conceptname(L("mun"));
-    G("dict") << " estado=" << strval(L("mun"),"estado");
-    G("dict") << " ibges=" << numval(L("mun"),"ibges");
-    G("dict") << " regiao=" << QuoteIfNeeded(strval(L("mun"),"regiao"));
-    G("dict") << " municipio=1\n";
-	L("mun") = next(L("mun"));
+while (L.mun) {
+	G.dict << conceptname(L.mun);
+    G.dict << " estado=" << strval(L.mun,"estado");
+    G.dict << " ibges=" << numval(L.mun,"ibges");
+    G.dict << " regiao=" << QuoteIfNeeded(strval(L.mun,"regiao"));
+    G.dict << " municipio=1\n";
+	L.mun = next(L.mun);
 }
 
 @@CODE

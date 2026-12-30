@@ -9,8 +9,8 @@
 @PATH _ROOT _headerZone
 
 @POST
-if (strstartswith(N("value"),"verbtxt")) {
-	N("type") == "verbtxt";
+if (strstartswith(N.value,"verbtxt")) {
+	N.type == "verbtxt";
 }
 
 @RULES

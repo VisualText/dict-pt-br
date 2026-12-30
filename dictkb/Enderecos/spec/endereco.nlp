@@ -16,10 +16,10 @@
 <5,5> var("cep");
 
 @POST
-S("con") = NovoEndereco(N(5));
-AdicionaRua(S("con"),N(1));
-addstrval(S("con"),"bairro",strtolower(N("$text",3)));
-AdicionaMunicipio(S("con"),N(4));
+S.con = NovoEndereco(N5);
+AdicionaRua(S.con,N1);
+addstrval(S.con,"bairro",strtolower(N3.$text));
+AdicionaMunicipio(S.con,N4);
 single();
 
 @RULES
@@ -39,10 +39,10 @@ _endreco <-
 <4,4> var("cep");
 
 @POST
-S("con") = NovoEndereco(N(4));
-AdicionaRua(S("con"),N(1));
-addstrval(S("con"),"bairro",strtolower(N("$text",2)));
-AdicionaMunicipio(S("con"),N(3));
+S.con = NovoEndereco(N4);
+AdicionaRua(S.con,N1);
+addstrval(S.con,"bairro",strtolower(N2.$text));
+AdicionaMunicipio(S.con,N3);
 single();
 
 @RULES

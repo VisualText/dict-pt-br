@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-"zone.txt" << N("$text",2) << "\n";
+"zone.txt" << N2.$text << "\n";
 single();
 
 @RULES

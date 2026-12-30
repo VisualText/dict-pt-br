@@ -9,8 +9,8 @@
 @PATH _ROOT _headerZone _liGroup _hiGroup
 
 @POST
-X("text") = X("text") + N("text");
-"hitext.txt" << X("text") << "\n";
+X.text = X.text + N.text;
+"hitext.txt" << X.text << "\n";
 
 @RULES
 _xNIL <-

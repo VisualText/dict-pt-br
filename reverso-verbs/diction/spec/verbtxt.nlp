@@ -9,9 +9,9 @@
 @PATH _ROOT _headerZone
 
 @POST
-"debug.txt" << "Verbtxt: " << N("value",1) << "\n";
-if (strstartswith(N("value",1),"verbtxt")) {
-	N("verbtxt",1) = 1;
+"debug.txt" << "Verbtxt: " << N1.value << "\n";
+if (strstartswith(N1.value,"verbtxt")) {
+	N1.verbtxt = 1;
 }
 
 @RULES

@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-"headerzone.txt" << N("text",1) << "\n\n";
-S("header") = N("text",1);
+"headerzone.txt" << N1.text << "\n\n";
+S.header = N1.text;
 single();
 
 @RULES

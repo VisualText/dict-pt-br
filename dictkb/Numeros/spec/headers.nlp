@@ -9,21 +9,21 @@
 @NODES _LINE
 
 @POST
-pnrename(X(2),"_cardinal");
+pnrename(X2,"_cardinal");
 @RULES
 _xNIL <-
 	cardinais	### (1)
 	@@
 	
 @POST
-pnrename(X(2),"_ordinal");
+pnrename(X2,"_ordinal");
 @RULES
 _xNIL <-
 	ordinais	### (1)
 	@@
 
 @POST
-pnrename(X(2),"_header");
+pnrename(X2,"_header");
 @RULES
 _xNIL <-
 	nome	### (1)

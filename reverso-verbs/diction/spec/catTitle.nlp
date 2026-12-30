@@ -9,7 +9,7 @@
 @PATH _ROOT _headerZone
 
 @POST
-S("title") = N("title",1);
+S.title = N1.title;
 single();
 
 @RULES

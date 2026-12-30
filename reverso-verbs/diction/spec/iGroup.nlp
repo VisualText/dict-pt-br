@@ -9,8 +9,8 @@
 @PATH _ROOT _headerZone 
 
 @POST
-if (N("attr",1) == "class") {
-	S("text") = N("$text",2);
+if (N1.attr == "class") {
+	S.text = N2.$text;
 	single();
 }
 
@@ -34,8 +34,8 @@ _iGroup <-
 #	@@
 
 @POST
-X("title") = N("$text",2);
-S("title") = N("$text",2);
+X.title = N2.$text;
+S.title = N2.$text;
 single();
 
 @RULES

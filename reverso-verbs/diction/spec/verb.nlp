@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-G("verb") = N("$text",5);
-"debug.txt" << "verb: " << G("verb") << "\n";
+G.verb = N5.$text;
+"debug.txt" << "verb: " << G.verb << "\n";
 singler(5,5);
 
 @RULES

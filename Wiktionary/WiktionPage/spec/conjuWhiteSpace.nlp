@@ -9,7 +9,7 @@
 @PATH _ROOT _textZone _LINE _conjugation
 
 @POST
-X("up",3) = 1;
+X3.up = 1;
 excise(1,1);
 
 @RULES

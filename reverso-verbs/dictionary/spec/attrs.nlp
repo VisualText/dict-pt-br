@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-"attr.txt" << N("$text",4) << "\n";
-G("verb") = N("$text",4);
+"attr.txt" << N4.$text << "\n";
+G.verb = N4.$text;
 single();
 
 @RULES

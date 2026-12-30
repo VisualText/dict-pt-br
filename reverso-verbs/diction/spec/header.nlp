@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-"header.txt" << N("$text",2) << "\n\n";
-S("text") = N("$text",2);
+"header.txt" << N2.$text << "\n\n";
+S.text = N2.$text;
 single();
 
 @RULES

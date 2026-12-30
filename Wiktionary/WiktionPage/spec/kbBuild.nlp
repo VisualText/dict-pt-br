@@ -12,12 +12,12 @@
 <1,1> vareq("header","Conjugação");
 
 @POST
-L("header") = strtolower(N("header",1));
-L("lang") = strtolower(X("language",3));
-L("type") = strtolower(N("conjug_type",1));
+L.header = strtolower(N1.header);
+L.lang = strtolower(X3.language);
+L.type = strtolower(N1.conjug_type);
 
-if (L("lang") == "pt" && L("header") == "conjugação" && L("type") == "regular") {
-			AddVerbInf(X("word",1),L("lang"),N(1));
+if (L.lang == "pt" && L.header == "conjugação" && L.type == "regular") {
+			AddVerbInf(X1.word,L.lang,N1);
 }
 
 @RULES

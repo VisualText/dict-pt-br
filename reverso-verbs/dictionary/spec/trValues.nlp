@@ -9,7 +9,7 @@
 @PATH _ROOT _bodyZone 
 
 @POST
-AddWord(N("value1"),N("value2"));
+AddWord(N.value1,N.value2);
 
 @RULES
 _xNIL <-

@@ -8,9 +8,9 @@
 
 @DECL
 
-AddWord(L("person"),L("word")) {
-	"word.txt" << L("person") << " " << L("word") << "\n";
-	DictionaryWord(G("word"),"person",L("person"),"str");
+AddWord(L.person,L.word) {
+	"word.txt" << L.person << " " << L.word << "\n";
+	DictionaryWord(G.word,"person",L.person,"str");
 }
 
 @@DECL

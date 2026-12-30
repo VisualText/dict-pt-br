@@ -25,7 +25,7 @@ _textStart <-
 	@@
 
 @POST
-X("word",1) = N("$text",4);
+X1.word = N4.$text;
 single();
 
 @RULES

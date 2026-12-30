@@ -8,6 +8,6 @@
 
 @CODE
 
-G("dict") << "# Numeros em Portugues\n"
+G.dict << "# Numeros em Portugues\n"
 
 @@CODE

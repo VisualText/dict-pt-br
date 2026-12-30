@@ -10,13 +10,13 @@
 
 @POST
 # Increment the counter to control the verbal forms
-++G("verb_form_cnt");
+++G.verb_form_cnt;
 
 # Clean the verbal form
-L("verb_form") = strclean(N("$text",2) + " " + N("$text",4));
+L.verb_form = strclean(N2.$text + " " + N4.$text);
 
 # Call the function to add to the knowledge base
-AddConjugationIrreg(L("verb_form"),X("word",1),G("verb_form_cnt"));
+AddConjugationIrreg(L.verb_form,X1.word,G.verb_form_cnt);
 single();
 
 @RULES

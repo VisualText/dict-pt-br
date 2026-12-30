@@ -10,5 +10,5 @@
 #     https://conjugator.reverso.net/conjugation-portuguese-verb-ser.html
 
 @CODE
-L("nothing") = 0;
+L.nothing = 0;
 @@CODE

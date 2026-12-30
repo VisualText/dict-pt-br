@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-S("language") = N("$text",2);
-"lang.txt" << N("$text",2) << "\n";
+S.language = N2.$text;
+"lang.txt" << N2.$text << "\n";
 single();
 
 @RULES
