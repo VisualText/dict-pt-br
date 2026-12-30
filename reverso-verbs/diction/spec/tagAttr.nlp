@@ -9,8 +9,8 @@
 @PATH _ROOT _headerZone _iOpen
 
 @POST
-X("attr") = N("$text",1);
-X("value") = N("$text",4);
+X.attr = N1.$text;
+X.value = N4.$text;
 
 @RULES
 _xNIL <-

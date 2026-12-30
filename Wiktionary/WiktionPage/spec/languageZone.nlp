@@ -9,7 +9,7 @@
 @NODES _textZone
 
 @POST
-S("language") = N("language",1);
+S.language = N1.language;
 single();
 
 @RULES

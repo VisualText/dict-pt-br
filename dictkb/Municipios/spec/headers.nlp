@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-pnrename(X(2),"_header");
+pnrename(X2,"_header");
 
 @RULES
 _xNIL <-

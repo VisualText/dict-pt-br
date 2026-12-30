@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-X("palavra",2) = strtolower(N("$treetext",1));
+X2.palavra = strtolower(N1.$treetext);
 
 @RULES
 _xNIL <-

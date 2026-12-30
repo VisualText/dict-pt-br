@@ -9,28 +9,28 @@
 @NODES _ROOT
 
 @POST
-G("dict") << N("palavra");
-if (N("num") && N("num") != "000")
-	G("dict") << " num=" << N("num");
-if (N("potencia"))
-	G("dict") << " " << "potencia=" << N("potencia");
-G("dict") << " " << G("type") << "=1";
-G("dict") << " numero=1\n";
+G.dict << N.palavra;
+if (N.num && N.num != "000")
+	G.dict << " num=" << N.num;
+if (N.potencia)
+	G.dict << " " << "potencia=" << N.potencia;
+G.dict << " " << G.type << "=1";
+G.dict << " numero=1\n";
 @RULES
 _xNIL <-
 	_LINE	### (1)
 	@@
 
 @POST
-G("type") = "cardinal";
+G.type = "cardinal";
 @RULES
 _xNIL <-
 	_cardinal	### (1)
 	@@
 
 @POST
-G("type") = "ordinal";
-G("dict") << "\n# Numeros ordinais\n";
+G.type = "ordinal";
+G.dict << "\n# Numeros ordinais\n";
 @RULES
 _xNIL <-
 	_ordinal	### (1)

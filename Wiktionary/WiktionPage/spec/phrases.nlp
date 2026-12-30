@@ -8,17 +8,17 @@
 
 @PATH _ROOT _textZone _LINE
 
-@POST X("root",3) = N("$text",3); X("numero",3) = N("$text",1); single();
+@POST X3.root = N3.$text; X3.numero = N1.$text; single();
 @RULES _numero <- _numero de _xALPHA @@
 
-@POST X("pessoa",3) = N("$text",1); single();
+@POST X3.pessoa = N1.$text; single();
 @RULES _pessoa <- _pessoa pessoa @@
 
-@POST X("numero",3) = N("$text",2); single();
+@POST X3.numero = N2.$text; single();
 @RULES _numero <- do _numero @@
 
-@POST X("tempo",3) = N("$text",2); single();
+@POST X3.tempo = N2.$text; single();
 @RULES _tempo <- do _tempo @@
 
-@POST X("root",3) = N("$text",3); single();
+@POST X3.root = N3.$text; single();
 @RULES _root <- do verbo _xALPHA @@

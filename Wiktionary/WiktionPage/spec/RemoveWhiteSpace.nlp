@@ -20,7 +20,7 @@ _xNIL <-
 
 
 @POST
-X("up",3) = 1;
+X3.up = 1;
 "found.txt" << "this\n";
 
 @RULES

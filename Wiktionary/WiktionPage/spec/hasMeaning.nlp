@@ -8,14 +8,14 @@
 
 @PATH _ROOT _textZone _headerZone _LINE
 
-@POST X("pessoa",3) = N("pessoa");
+@POST X3.pessoa = N.pessoa;
 @RULES _xNIL <- _pessoa	@@
 
-@POST X("numero",3) = N("numero");
+@POST X3.numero = N.numero;
 @RULES _xNIL <- _numero	@@
 
-@POST X("tempo",3) = N("tempo");
+@POST X3.tempo = N.tempo;
 @RULES _xNIL <- _tempo	@@
 
-@POST X("root",3) = N("root");
+@POST X3.root = N.root;
 @RULES _xNIL <- _root	@@

@@ -9,23 +9,23 @@
 @PATH _ROOT _LINE _num
 
 @POST
-L("potencia") = strpiece(N("$text",3),3,strlength(N("$text",3)));
-X("potencia",2) = L("potencia");
+L.potencia = strpiece(N3.$text,3,strlength(N3.$text));
+X2.potencia = L.potencia;
 
-if (L("potencia")) {
-	L("pot") = num(L("potencia"));
-	L("c") = 1;
-	while (L("c")++ < L("pot")) {
-		L("zeros") = L("zeros") + "000";
+if (L.potencia) {
+	L.pot = num(L.potencia);
+	L.c = 1;
+	while (L.c++ < L.pot) {
+		L.zeros = L.zeros + "000";
 	}
 } else {
-	L("zeros") = 0;
-	L("pot") = 0;
+	L.zeros = 0;
+	L.pot = 0;
 }
 
-if (L("pot") <= 6) {
-	L("str") = N("$text",1) + N("$text",2) + "000" + L("zeros");
-	X("num",2) = L("str");
+if (L.pot <= 6) {
+	L.str = N1.$text + N2.$text + "000" + L.zeros;
+	X2.num = L.str;
 }
 
 @RULES
@@ -36,8 +36,8 @@ _xNIL <-
 	@@
 
 @POST
-L("str") = N("$text",1);
-X("num",2) = L("str");
+L.str = N1.$text;
+X2.num = L.str;
 
 @RULES
 _xNIL <-

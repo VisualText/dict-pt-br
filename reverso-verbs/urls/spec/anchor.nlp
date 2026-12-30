@@ -9,9 +9,9 @@
 @NODES _ROOT
 
 @POST
-L("url") = N("$text",6);
-if (strstartswith(L("url"),"conjugation-portuguese")) {
-	"urls.txt" << "https://conjugator.reverso.net/" << N("$text",6) << "\n";
+L.url = N6.$text;
+if (strstartswith(L.url,"conjugation-portuguese")) {
+	"urls.txt" << "https://conjugator.reverso.net/" << N6.$text << "\n";
 }
 
 @RULES

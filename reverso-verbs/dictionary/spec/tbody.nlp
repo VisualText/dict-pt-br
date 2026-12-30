@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-"verb.txt" << N("$text",4) << "\n";
+"verb.txt" << N4.$text << "\n";
 single();
 @RULES
 _header <-

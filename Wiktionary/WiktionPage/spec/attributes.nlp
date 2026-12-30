@@ -8,17 +8,17 @@
 
 @PATH _ROOT _textZone _headerZone _LINE
 
-@POST X("lang") = N("lang");
+@POST X.lang = N.lang;
 @RULES _xNIL <- _langauge @@
 
-@POST X("pessoa",3) = X("pessoa",4); X("meaning",3) = 1;
+@POST X3.pessoa = X4.pessoa; X3.meaning = 1;
 @RULES _xNIL <- _pessoa	@@
 
-@POST X("numero",3) = X("numero",4); X("meaning",3) = 1;
+@POST X3.numero = X4.numero; X3.meaning = 1;
 @RULES _xNIL <- _numero	@@
 
-@POST X("tempo",3) = X("tempo",4); X("meaning",3) = 1;
+@POST X3.tempo = X4.tempo; X3.meaning = 1;
 @RULES _xNIL <- _tempo	@@
 
-@POST X("root",3) = X("root",4); X("meaning",3) = 1;
+@POST X3.root = X4.root; X3.meaning = 1;
 @RULES _xNIL <- _root	@@

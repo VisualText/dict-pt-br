@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-S("level") = N("$text",4);
-"headers.txt" << N("$text",4) << " close\n";
+S.level = N4.$text;
+"headers.txt" << N4.$text << " close\n";
 single();
 
 @RULES
@@ -23,8 +23,8 @@ _headerClose <-
 	@@
 
 @POST
-S("level") = N("$text",3);
-"headers.txt" << N("$text",3) << " open\n";
+S.level = N3.$text;
+"headers.txt" << N3.$text << " open\n";
 single();
 
 @RULES

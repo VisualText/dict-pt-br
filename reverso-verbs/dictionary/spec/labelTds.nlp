@@ -9,7 +9,7 @@
 @PATH _ROOT _bodyZone _trZone _tdZone
 
 @POST
-X("value") = N("$text",3);
+X.value = N3.$text;
 
 @RULES
 _xNIL <-

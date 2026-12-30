@@ -9,8 +9,8 @@
 @PATH _ROOT _bodyZone _trZone
 
 @POST
-X("value1") = N("value",1);
-X("value2") = N("value",2);
+X.value1 = N1.value;
+X.value2 = N2.value;
 
 @RULES
 _xNIL <-

@@ -9,7 +9,7 @@
 @PATH _ROOT _headerZone _catGroup _liGroup
 
 @POST
-G("file") << G("verb") << " \"" << X("header",2) << "\" " << N("text",3) << "\n";
+G.file << G.verb << " \"" << X2.header << "\" " << N3.text << "\n";
 
 @RULES
 _xNIL <-
@@ -19,7 +19,7 @@ _xNIL <-
 	@@
 
 @POST
-G("file") << G("verb") << " \"" << X("header",2) << "\" " << N("text",1) << " " << N("text",2) << "\n";
+G.file << G.verb << " \"" << X2.header << "\" " << N1.text << " " << N2.text << "\n";
 
 @RULES
 _xNIL <-

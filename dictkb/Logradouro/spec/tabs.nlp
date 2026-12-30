@@ -9,11 +9,11 @@
 @NODES _LINE
 
 @POST
-X("abrev",2) = getconcept(G("abrev"),strtolower(N("$text",2)));
-addstrval(X("abrev",2),"completo",strtolower(N("$text",4)));
+X2.abrev = getconcept(G.abrev,strtolower(N2.$text));
+addstrval(X2.abrev,"completo",strtolower(N4.$text));
 
-X("completo",2) = getconcept(G("completo"),strtolower(N("$text",4)));
-addstrval(X("completo",2),"abrev",strtolower(N("$text",2)));
+X2.completo = getconcept(G.completo,strtolower(N4.$text));
+addstrval(X2.completo,"abrev",strtolower(N2.$text));
 
 
 @RULES

@@ -8,6 +8,6 @@
 
 @CODE
 
-G("dict") = "pt-numeros.dict";
+G.dict = "pt-numeros.dict";
 
 @@CODE

@@ -12,10 +12,10 @@
 <2,2> var("logradouro");
 
 @POST
-S("logradouro") = N("completo",2);
-S("nome") = N("completo",3);
-S("numero") = N("$text",4);
-if (N(5) && N("tipo")) S("tipo") = N("completo");
+S.logradouro = N2.completo;
+S.nome = N3.completo;
+S.numero = N4.$text;
+if (N5 && N.tipo) S.tipo = N.completo;
 single();
 
 @RULES
@@ -31,7 +31,7 @@ _rua <-
 <2,2> var("logradouro");
 
 @POST
-if (N(4) && N("tipo")) S("tipo") = N("completo");
+if (N4 && N.tipo) S.tipo = N.completo;
 single();
 
 @RULES
@@ -43,10 +43,10 @@ _rua <-
 	@@
 
 @POST
-S("logradouro") = "rua";
-S("nome") = N("$text",2);
-S("numero") = N("$text",3);
-if (N(4) && N("tipo")) S("tipo") = N("completo");
+S.logradouro = "rua";
+S.nome = N2.$text;
+S.numero = N3.$text;
+if (N4 && N.tipo) S.tipo = N.completo;
 single();
 
 @RULES

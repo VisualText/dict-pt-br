@@ -9,7 +9,7 @@
 @PATH _ROOT _headerZone _liGroup
 
 @POST
-"hiGroup.txt" << N("$text",2) << "\n";
+"hiGroup.txt" << N2.$text << "\n";
 single();
 
 @RULES

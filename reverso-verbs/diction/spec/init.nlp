@@ -8,14 +8,14 @@
 
 @CODE
 
-G("filepath") = G("$apppath") + "\input\portverbs.txt";
-"debug.txt" << G("filepath") << "\n";
+G.filepath = G.$apppath + "\input\portverbs.txt";
+"debug.txt" << G.filepath << "\n";
 
-if (G("$inputname") == "file001.txt") {
-	G("file") = openfile(G("filepath"));
+if (G.$inputname == "file001.txt") {
+	G.file = openfile(G.filepath);
 }
 else {
-	G("file") = openfile(G("filepath"),"app");
+	G.file = openfile(G.filepath,"app");
 }
 
 @@CODE

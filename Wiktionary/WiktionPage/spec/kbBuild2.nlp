@@ -9,16 +9,16 @@
 @PATH _ROOT _textZone _languageZone
 
 @POST
-L("header") = strtolower(N("header",1));
-L("lang") = strtolower(X("language",3));
-"build.txt" << L("header") << "\n";
-if (L("lang") == "pt") {
-	if (L("header") == "forma verbal" 
-		|| strcontains("substantivo",L("header"))
-		|| strcontains("pronome",L("header"))
+L.header = strtolower(N1.header);
+L.lang = strtolower(X3.language);
+"build.txt" << L.header << "\n";
+if (L.lang == "pt") {
+	if (L.header == "forma verbal" 
+		|| strcontains("substantivo",L.header)
+		|| strcontains("pronome",L.header)
 		) {
 
-		AddWord(X("word",1),X("language",3),N(1));
+		AddWord(X1.word,X3.language,N1);
 	}
 }
 

@@ -10,17 +10,17 @@
 
 @POST
 
-L("mun") = N("$text",2);
-X("con",2) = getconcept(G("kb"),strpiece(strtolower(L("mun")),2,strlength(L("mun"))-1));
-addnumval(X("con",2),"ibge",num(N("$text",4)));
-addnumval(X("con",2),"ibges",num(N("$text",6)));
-addstrval(X("con",2),"estado",strtolower(N("$text",8)));
-addstrval(X("con",2),"mun",strtolower(N("$text",10)));
-L("reg") = strsubst(strtolower(N("$text",12)),"região ",0);
-addstrval(X("con",2),"regiao",L("reg"));
-if (N(14)) addnumval(X("con",2),"pop",num(N("$text",14)));
-addstrval(X("con",2),"porte",strtolower(N("$text",16)));
-if (N(18)) addstrval(X("con",2),"capital",strtolower(N("$text",18)));
+L.mun = N2.$text;
+X2.con = getconcept(G.kb,strpiece(strtolower(L.mun),2,strlength(L.mun)-1));
+addnumval(X2.con,"ibge",num(N4.$text));
+addnumval(X2.con,"ibges",num(N6.$text));
+addstrval(X2.con,"estado",strtolower(N8.$text));
+addstrval(X2.con,"mun",strtolower(N10.$text));
+L.reg = strsubst(strtolower(N12.$text),"região ",0);
+addstrval(X2.con,"regiao",L.reg);
+if (N14) addnumval(X2.con,"pop",num(N14.$text));
+addstrval(X2.con,"porte",strtolower(N16.$text));
+if (N18) addstrval(X2.con,"capital",strtolower(N18.$text));
 
 @RULES
 _xNIL <-

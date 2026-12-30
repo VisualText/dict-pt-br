@@ -10,17 +10,17 @@
 
 @POST
 
-X("completo",2) = getconcept(G("completo"),strtolower(N("$text",4)));
-addnumval(X("completo",2),"ibge",num(N("$text",2)));
-addstrval(X("completo",2),"abrev",strtolower(N("$text",6)));
-L("reg") = strsubst(strtolower(N("$text",8)),"região ",0);
-addstrval(X("completo",2),"regiao",L("reg"));
-addnumval(X("completo",2),"mun",num(N("$text",10)));
+X2.completo = getconcept(G.completo,strtolower(N4.$text));
+addnumval(X2.completo,"ibge",num(N2.$text));
+addstrval(X2.completo,"abrev",strtolower(N6.$text));
+L.reg = strsubst(strtolower(N8.$text),"região ",0);
+addstrval(X2.completo,"regiao",L.reg);
+addnumval(X2.completo,"mun",num(N10.$text));
 
-X("abrev",2) = getconcept(G("abrev"),strtolower(N("$text",6)));
-addstrval(X("abrev",2),"completo",N("$text",4));
-addnumval(X("abrev",2),"ibge",num(N("$text",2)));
-addstrval(X("abrev",2),"regiao",L("reg"));
+X2.abrev = getconcept(G.abrev,strtolower(N6.$text));
+addstrval(X2.abrev,"completo",N4.$text);
+addnumval(X2.abrev,"ibge",num(N2.$text));
+addstrval(X2.abrev,"regiao",L.reg);
 
 @RULES
 _xNIL <-

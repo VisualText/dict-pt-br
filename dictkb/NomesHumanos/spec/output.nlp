@@ -8,16 +8,16 @@
 
 @CODE
 
-G("dict") << "# Nomes comuns de pessoas\n";
+G.dict << "# Nomes comuns de pessoas\n";
 
-sortchilds(G("kb"));
-SaveKB("pt-nomes.kbb",G("kb"),2);
+sortchilds(G.kb);
+SaveKB("pt-nomes.kbb",G.kb,2);
 
-L("nome") = down(G("kb"));
+L.nome = down(G.kb);
 
-while (L("nome")) {
-	G("dict") << conceptname(L("nome")) << " genero=" << strval(L("nome"),"genero") << " pessoa=1\n";
-	L("nome") = next(L("nome"));
+while (L.nome) {
+	G.dict << conceptname(L.nome) << " genero=" << strval(L.nome,"genero") << " pessoa=1\n";
+	L.nome = next(L.nome);
 }
 
 @@CODE

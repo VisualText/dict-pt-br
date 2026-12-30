@@ -9,10 +9,10 @@
 @NODES _LINE
 
 @POST
-X("con",2) = getconcept(G("kb"),strtolower(N("$text",4)));
-L("gen") = "f";
-if (N("$text",2) == "Masculinos") L("gen") = "m";
-addstrval(X("con",2),"genero",L("gen"));
+X2.con = getconcept(G.kb,strtolower(N4.$text));
+L.gen = "f";
+if (N2.$text == "Masculinos") L.gen = "m";
+addstrval(X2.con,"genero",L.gen);
 
 @RULES
 _xNIL <-

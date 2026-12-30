@@ -12,8 +12,8 @@
 <1,1> vareq("level",3);
 
 @POST
-S("header") = N("header",1);
-S("level") = N("level",1);
+S.header = N1.header;
+S.level = N1.level;
 single();
 
 @RULES

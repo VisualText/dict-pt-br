@@ -8,7 +8,7 @@
 
 @CODE
 
-G("dict") = "pt-municipios.dict";
-G("kb") = getconcept(findroot(),"municipio");
+G.dict = "pt-municipios.dict";
+G.kb = getconcept(findroot(),"municipio");
 
 @@CODE

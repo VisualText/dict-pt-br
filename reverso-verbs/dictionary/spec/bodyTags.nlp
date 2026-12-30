@@ -9,8 +9,8 @@
 @NODES _bodyZone
 
 @POST
-L("name") = "_" + N("$text",3) + "Close";
-group(1,4,L("name"));
+L.name = "_" + N3.$text + "Close";
+group(1,4,L.name);
 
 @RULES
 _xNIL <- 
@@ -21,8 +21,8 @@ _xNIL <-
 	@@
 
 @POST
-L("name") = "_" + N("$text",2);
-group(1,4,L("name"));
+L.name = "_" + N2.$text;
+group(1,4,L.name);
 
 @RULES
 _xNIL <- 

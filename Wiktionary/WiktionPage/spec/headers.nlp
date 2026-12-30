@@ -9,11 +9,11 @@
 @PATH _ROOT _textZone _LINE
 
 @POST
-S("header") = N("$text",2);
-S("level") = strlength(N("$text",1));
-X("header") = N("$text",2);
-X("up") = 1;
-"header.txt" << N("$text",2) << "\n";
+S.header = N2.$text;
+S.level = strlength(N1.$text);
+X.header = N2.$text;
+X.up = 1;
+"header.txt" << N2.$text << "\n";
 single();
 
 @RULES
